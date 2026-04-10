@@ -28,9 +28,7 @@
                 <button class="btn btn-sm btn-outline-primary d-none d-xl-inline-block rtl-toggle" title="Toggle RTL">RTL</button>                
                 <a href="dashboard.html" class="btn btn-sm btn-outline-primary d-none d-xl-inline-block" title="Dashboard"><i class="fas fa-th-large"></i></a>
                 
-                <a href="cart.html" class="position-relative text-dark ms-1">
-                    🛒 <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 10px;">3</span>
-                </a>
+
                 
                 <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
                     <span class="navbar-toggler-icon"></span>
@@ -72,42 +70,72 @@
         </div>
     </nav>
 
-    <div class="container py-64">
-        <h1 class="display-3 fw-bold mb-3 text-center reveal-text">Safety Insights & News</h1>
-        <p class="text-center text-muted mb-5 lead reveal-text">Expert analysis on industrial trends, compliance, and workplace protection.</p>
+    <!-- Page Header (Blog) -->
+    <div class="py-64 mb-64" style="background: var(--primary-color); position: relative; overflow: hidden;">
+        <!-- Subtle decorative background text -->
+        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 14vw; font-weight: 900; color: rgba(255,255,255,0.03); white-space: nowrap; pointer-events: none; text-transform: uppercase;">Safety News</div>
         
+        <div class="container text-center position-relative z-1 reveal-text">
+            <h1 class="display-3 fw-bold mb-3 text-white">Safety Insights & News</h1>
+            <p class="text-white-50 mb-4 mx-auto lead" style="max-width: 700px;">Expert analysis on industrial trends, compliance, and workplace protection.</p>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center text-uppercase h6 fw-bold">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
+                    <li class="breadcrumb-item active text-accent" aria-current="page">Blog</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+        
+    <div class="container py-64">
         <!-- Blog Top Categories -->
         <div class="row g-4 mb-64 mt-4 reveal-text">
             <div class="col-md-6 col-lg-3">
-                <div class="card h-100 hover-zoom category-blog-card p-4 text-center border-0 shadow-sm" style="background: linear-gradient(135deg, rgba(0, 74, 153, 0.05), #fff);">
-                    <div class="display-5 mb-3">👷</div>
-                    <h5 class="fw-bold">PPE Trends</h5>
-                    <p class="small text-muted">The latest in gear technology</p>
-                    <a href="#" class="stretched-link"></a>
+                <div class="card h-100 category-blog-card border-0 shadow-sm overflow-hidden">
+                    <div class="blog-cat-img-wrapper">
+                        <img src="assets/images/blog-ppe.png" alt="PPE Trends" class="blog-cat-img">
+                    </div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="fw-bold">PPE Trends</h5>
+                        <p class="small text-muted mb-0">The latest in gear technology</p>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3">
-                <div class="card h-100 hover-zoom category-blog-card p-4 text-center border-0 shadow-sm" style="background: linear-gradient(135deg, rgba(255, 111, 0, 0.05), #fff);">
-                    <div class="display-5 mb-3">📋</div>
-                    <h5 class="fw-bold">OSHA Updates</h5>
-                    <p class="small text-muted">Stay compliant with laws</p>
-                    <a href="#" class="stretched-link"></a>
+                <div class="card h-100 category-blog-card border-0 shadow-sm overflow-hidden">
+                    <div class="blog-cat-img-wrapper">
+                        <img src="assets/images/blog-osha.png" alt="OSHA Updates" class="blog-cat-img">
+                    </div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="fw-bold">OSHA Updates</h5>
+                        <p class="small text-muted mb-0">Stay compliant with laws</p>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3">
-                <div class="card h-100 hover-zoom category-blog-card p-4 text-center border-0 shadow-sm" style="background: linear-gradient(135deg, rgba(40, 167, 69, 0.05), #fff);">
-                    <div class="display-5 mb-3">🩹</div>
-                    <h5 class="fw-bold">First Aid</h5>
-                    <p class="small text-muted">Critical emergency response</p>
-                    <a href="#" class="stretched-link"></a>
+                <div class="card h-100 category-blog-card border-0 shadow-sm overflow-hidden">
+                    <div class="blog-cat-img-wrapper">
+                        <img src="assets/images/blog-firstaid.png" alt="First Aid" class="blog-cat-img">
+                    </div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="fw-bold">First Aid</h5>
+                        <p class="small text-muted mb-0">Critical emergency response</p>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3">
-                <div class="card h-100 hover-zoom category-blog-card p-4 text-center border-0 shadow-sm" style="background: linear-gradient(135deg, rgba(108, 117, 125, 0.05), #fff);">
-                    <div class="display-5 mb-3">🏢</div>
-                    <h5 class="fw-bold">Management</h5>
-                    <p class="small text-muted">Safety culture & leadership</p>
-                    <a href="#" class="stretched-link"></a>
+                <div class="card h-100 category-blog-card border-0 shadow-sm overflow-hidden">
+                    <div class="blog-cat-img-wrapper">
+                        <img src="assets/images/blog-management.png" alt="Management" class="blog-cat-img">
+                    </div>
+                    <div class="card-body p-4 text-center">
+                        <h5 class="fw-bold">Management</h5>
+                        <p class="small text-muted mb-0">Safety culture & leadership</p>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -136,7 +164,7 @@
                         <span class="badge mb-3" style="background-color: var(--primary-color) !important;">Compliance News</span>
                         <h2 class="mb-4 display-6 fw-bold">Understanding the 2026 OSHA Eye Protection Updates</h2>
                         <p class="text-muted lead mb-4">Starting next month, new regulations will come into effect regarding high-impact splash protection in chemical refineries. Here is what safety managers need to know...</p>
-                        <a href="blog-details.html" class="btn btn-primary px-4 py-2">Read Full Article</a>
+
                     </div>
                 </article>
             </div>

@@ -123,6 +123,19 @@ a:hover {
     box-shadow: 0 10px 20px rgba(0, 74, 153, 0.2);
 }
 
+.btn-secondary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: #fff !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+
 /* --- Standard Brand Identity --- */
 .brand-identity {
     display: flex;
@@ -862,13 +875,25 @@ body {
 }
 
 .category-card .icon-box {
-    font-size: 3.5rem;
-    margin-bottom: 1.5rem;
+    width: 100%;
+    height: 200px;
+    margin-bottom: 2rem;
     transition: transform 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border-radius: 0;
+    padding: 0;
+    overflow: hidden;
+    border: none;
 }
 
-.category-card:hover .icon-box {
-    transform: scale(1.2) rotate(5deg);
+.category-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
 }
 
 .category-card h5 {
@@ -1097,7 +1122,7 @@ footer a:hover {
 }
 
 .category-card:hover .icon-box {
-    transform: scale(1.2) rotate(5deg);
+    transform: none;
 }
 
 .category-card h5 {
@@ -1173,7 +1198,7 @@ footer a:hover {
 }
 
 .category-card:hover .icon-box {
-    transform: scale(1.2) rotate(5deg);
+    transform: none;
 }
 
 .category-card h5 {
@@ -2935,6 +2960,7 @@ footer a:hover {
     border-color: var(--primary-color) !important;
     color: var(--primary-color) !important;
     background: transparent !important;
+    font-size: 1.4rem !important;
 }
 
 #theme-toggle:hover {
@@ -3158,3 +3184,53 @@ footer a:hover {
     }
 }
 
+
+/* Blog Category Cards Enhancement */
+.category-blog-card {
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    background: #fff;
+    border-radius: 16px !important;
+}
+
+.category-blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 74, 153, 0.1) !important;
+}
+
+.blog-cat-img-wrapper {
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.blog-cat-img {
+    width: 100%;
+    height: 100%;
+    padding: 0px;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.category-blog-card:hover .blog-cat-img {
+    transform: scale(1.1);
+}
+
+.category-blog-card .card-body {
+    padding: 1.5rem !important;
+}
+
+.dark-mode .blog-cat-img-wrapper {
+    background: #21262d;
+}
+
+.dark-mode .category-blog-card {
+    background: #1c2128;
+}
+
+.dark-mode .category-blog-card .card-body {
+    background: #1c2128;
+}

@@ -298,10 +298,14 @@ body.dark-mode.bg-white {
     border-bottom: 1px solid #30363d;
 }
 
-.dark-mode .category-card,
-.dark-mode .icon-box {
+.dark-mode .category-card {
     background: var(--bg-alt) !important;
     border-color: var(--border-color) !important;
+}
+
+.dark-mode .icon-box {
+    background: transparent !important;
+    border: none !important;
 }
 
 .dark-mode .materials-section::before {
