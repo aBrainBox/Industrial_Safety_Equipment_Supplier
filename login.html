@@ -24,6 +24,10 @@
             background-color: #000000 !important;
         }
 
+        .auth-theme-toggle {
+            z-index: 1035;
+        }
+
         @media (max-width: 991.98px) {
             .auth-theme-toggle {
                 position: absolute !important;
@@ -31,27 +35,36 @@
                 right: 1rem !important;
                 margin: 0 !important;
             }
+        }
 
-            .auth-theme-toggle #theme-toggle,
-            .auth-theme-toggle #theme-toggle:focus,
-            .auth-theme-toggle #theme-toggle:focus-visible,
-            .auth-theme-toggle #theme-toggle:active,
-            .dark-mode .auth-theme-toggle #theme-toggle,
-            .dark-mode .auth-theme-toggle #theme-toggle:focus,
-            .dark-mode .auth-theme-toggle #theme-toggle:focus-visible,
-            .dark-mode .auth-theme-toggle #theme-toggle:active,
-            .auth-theme-toggle #theme-toggle:not(:hover),
-            .dark-mode .auth-theme-toggle #theme-toggle:not(:hover) {
-                background: transparent !important;
-                color: var(--primary-color) !important;
-                border-color: var(--primary-color) !important;
-                box-shadow: none !important;
-            }
+        .password-field-wrap {
+            position: relative;
+        }
 
-            .auth-theme-toggle #theme-toggle:hover {
-                background: var(--primary-color) !important;
-                color: #fff !important;
-            }
+        .password-field-wrap .form-control {
+            padding-right: 3rem;
+        }
+
+        .password-toggle-btn {
+            position: absolute;
+            top: 50%;
+            right: 0.95rem;
+            transform: translateY(-50%);
+            border: 0;
+            background: transparent;
+            color: #6c757d;
+            padding: 0;
+            line-height: 1;
+        }
+
+        .password-toggle-btn:focus {
+            outline: none;
+            box-shadow: none;
+        }
+
+        .forgot-password-link {
+            display: inline-block;
+            margin-top: 0.75rem;
         }
     </style>
     <link rel="icon" type="image/png" href="assets/images/logo.svg">
@@ -75,11 +88,16 @@
             </div>
             
             <div class="mb-4">
-                <div class="d-flex justify-content-between mb-1">
-                    <label class="form-label fw-bold mb-0">Password</label>
-                    <a href="#" class="small text-decoration-none">Forgot?</a>
+                <label class="form-label fw-bold">Password</label>
+                <div class="password-field-wrap">
+                    <input type="password" class="form-control form-control-lg bg-light" placeholder="********" required>
+                    <button type="button" class="password-toggle-btn" aria-label="Show password" aria-pressed="false">
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
                 </div>
-                <input type="password" class="form-control form-control-lg bg-light" placeholder="••••••••" required>
+                <div class="text-end">
+                    <a href="#" class="small text-decoration-none forgot-password-link">Forgot Password?</a>
+                </div>
             </div>
 
             <div class="mb-4 form-check">
@@ -87,7 +105,7 @@
                 <label class="form-check-label small" for="remember">Stay logged in for 30 days</label>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-lg w-100 py-3 shadow-sm mb-4">Secure Login</button>
+            <button type="submit" class="btn btn-primary btn-lg w-100 py-3 shadow-sm mb-4">Login</button>
 
             <div class="mb-4 text-center">
                 <div class="position-relative mb-4">
@@ -97,7 +115,7 @@
                 <div class="d-flex justify-content-center gap-3">
                     <a href="#" class="btn social-login-btn rounded-circle google-btn" title="Login with Google"><i class="fab fa-google"></i></a>
                     <a href="#" class="btn social-login-btn rounded-circle facebook-btn" title="Login with Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" class="btn social-login-btn rounded-circle twitter-btn" title="Login with Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="btn social-login-btn rounded-circle twitter-btn" title="Login with Apple"><i class="fab fa-apple"></i></a>
                 </div>
             </div>
 
@@ -106,8 +124,9 @@
     </div>
 
     <!-- Theme Control Floating Button -->
-    <div class="position-fixed top-0 end-0 m-4 auth-theme-toggle">
-        <span class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode" style="cursor: pointer;">🌓</span>
+    <div class="position-fixed top-0 end-0 m-4 auth-theme-toggle d-flex align-items-center gap-2 gap-sm-3">
+        <span class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode" style="cursor: pointer;">&#x1F313;</span>
+        <button class="btn btn-sm btn-outline-primary rtl-toggle" title="Toggle RTL">RTL</button>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

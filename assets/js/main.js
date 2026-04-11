@@ -216,6 +216,27 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // -------------------------------------------------------------------------
+    // Password Visibility Toggle
+    // -------------------------------------------------------------------------
+    const passwordToggles = document.querySelectorAll('.password-toggle-btn');
+    passwordToggles.forEach(toggle => {
+        toggle.addEventListener('click', () => {
+            const passwordField = toggle.parentElement?.querySelector('input');
+            const icon = toggle.querySelector('i');
+
+            if (!passwordField || !icon) {
+                return;
+            }
+
+            const isHidden = passwordField.type === 'password';
+            passwordField.type = isHidden ? 'text' : 'password';
+            toggle.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
+            toggle.setAttribute('aria-pressed', String(isHidden));
+            icon.className = isHidden ? 'fa-regular fa-eye-slash' : 'fa-regular fa-eye';
+        });
+    });
+
+    // -------------------------------------------------------------------------
     // Product Filters (Home & Shop)
     // -------------------------------------------------------------------------
     const productFilters = document.querySelectorAll('.filter-btn');

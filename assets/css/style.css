@@ -641,6 +641,31 @@ body {
     transform: translateY(-3px);
 }
 
+@media (max-width: 991px) {
+    .hero-cta-group {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px !important;
+    }
+
+    .hero-cta-group .btn-premium-primary,
+    .hero-cta-group .btn-premium-accent {
+        width: min(100%, 280px);
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-cta-group .btn-premium-primary {
+        display: inline-flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+    .hero-cta-group .btn-premium-primary i {
+        flex-shrink: 0;
+    }
+}
+
 .hero-image-wrap {
     position: relative;
     padding: 20px;
@@ -1220,6 +1245,25 @@ footer a:hover {
 .category-card:hover .view-link {
     opacity: 1;
     color: var(--accent-color);
+}
+
+.equipment-categories-section .category-card .icon-box {
+    width: 100%;
+    max-width: none;
+    height: 220px;
+    margin-bottom: 2rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.equipment-categories-section .category-card .category-img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
 }
 
 footer {
@@ -2264,6 +2308,11 @@ footer a:hover {
     position: relative;
     overflow: hidden;
     z-index: 5;
+}
+
+.innovation-cta-group .btn {
+    min-width: 220px;
+    text-align: center;
 }
 
 .innovation-image-wrapper {
